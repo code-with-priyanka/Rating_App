@@ -1,0 +1,230 @@
+/* =========================
+   Global Theme
+========================= */
+
+:root {
+  --primary: #4f46e5;
+  --primary-hover: #4338ca;
+  --secondary: #0f172a;
+  --accent: #06b6d4;
+
+  --success: #22c55e;
+  --warning: #f59e0b;
+  --danger: #ef4444;
+
+  --background: #f8fafc;
+  --surface: #ffffff;
+  --surface-hover: #f1f5f9;
+
+  --text: #0f172a;
+  --text-light: #64748b;
+
+  --border: #e2e8f0;
+
+  --shadow:
+    0 10px 30px rgba(15, 23, 42, 0.08);
+
+  --radius: 16px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--background);
+  color: var(--text);
+  font-family: Inter, Segoe UI, sans-serif;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* =========================
+   Navbar
+========================= */
+
+.navbar {
+  background: white;
+  box-shadow: var(--shadow);
+}
+
+/* =========================
+   Dashboard
+========================= */
+
+.container {
+  padding-top: 20px;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-weight: 700;
+}
+
+.card {
+  border: none !important;
+  border-radius: var(--radius) !important;
+  background: var(--surface);
+  box-shadow: var(--shadow);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  background: var(--surface-hover);
+}
+
+/* =========================
+   Buttons
+========================= */
+
+.btn-primary {
+  background: var(--primary) !important;
+  border: none !important;
+  border-radius: 10px !important;
+  padding: 10px 20px !important;
+}
+
+.btn-primary:hover {
+  background: var(--primary-hover) !important;
+}
+
+.btn-success {
+  border-radius: 10px !important;
+}
+
+.btn-danger {
+  border-radius: 10px !important;
+}
+
+/* =========================
+   Inputs
+========================= */
+
+.form-control {
+  border-radius: 10px !important;
+  padding: 12px !important;
+  border: 1px solid var(--border) !important;
+}
+
+.form-control:focus {
+  border-color: var(--primary) !important;
+  box-shadow: 0 0 0 0.2rem rgba(79, 70, 229, 0.15) !important;
+}
+
+/* =========================
+   Tables
+========================= */
+
+.table {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.table thead {
+  background: var(--secondary);
+  color: white;
+}
+
+.table tbody tr:hover {
+  background: #f8fafc;
+}
+
+/* =========================
+   Login / Signup
+========================= */
+
+.auth-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background:
+    linear-gradient(
+      135deg,
+      #4f46e5,
+      #06b6d4
+    );
+}
+
+.auth-card {
+  width: 420px;
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.15);
+}
+
+/* =========================
+   Dashboard Stats
+========================= */
+
+.stat-card {
+  color: white;
+  border-radius: 18px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.stat-users {
+  background:
+    linear-gradient(
+      135deg,
+      #4f46e5,
+      #7c3aed
+    );
+}
+
+.stat-stores {
+  background:
+    linear-gradient(
+      135deg,
+      #06b6d4,
+      #0891b2
+    );
+}
+
+.stat-ratings {
+  background:
+    linear-gradient(
+      135deg,
+      #22c55e,
+      #16a34a
+    );
+}
+
+/* =========================
+   Store Cards
+========================= */
+
+.store-card {
+  border-radius: 18px;
+  padding: 20px;
+  background: white;
+  box-shadow: var(--shadow);
+  transition: 0.3s;
+}
+
+.store-card:hover {
+  transform: scale(1.02);
+}
+
+/* =========================
+   Animations
+========================= */
+
+button,
+.card,
+.store-card {
+  transition: all 0.3s ease;
+}
